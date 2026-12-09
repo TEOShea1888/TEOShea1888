@@ -1,51 +1,71 @@
-👋 Hello, I'm Dr Tom O'Shea |
+# 👋 Hello, I'm Dr Thomas O'Shea
 
-I am a Senior Analyst for Place at the West of England Mayoral Combined Authority and a researcher working at the intersection of spatial modelling, behavioural analysis and environmental intelligence. I build transparent, reproducible analytical systems that help organisations understand how people interact with their environments and how places evolve under social, spatial and environmental pressures.
+**Senior Analyst for Place at the West of England Mayoral Combined Authority (WECA)**
 
-🔍 What I work on:
+I develop analytical frameworks that combine spatial modelling, data science and machine learning to better understand how people interact with places, services and environments. 
 
-- Spatial and agent‑based modelling
+My work supports evidence-based decision-making across housing, health, homelessness, environmental planning and regional development.
 
-- Gravity and interaction frameworks for greenspace and place‑based behaviour
+I am particularly interested in how complex social and spatial systems shape outcomes, and how analytical approaches can help reveal relationships between people, places, infrastructure and the wider environments in which they operate.
 
-- Housing, accessibility and land‑use analytics
+## Current Focus
 
-- Reproducible scientific workflows in R, Quarto and GitHub
+- Homelessness and rough sleeping analytics
+- Predictive modelling and machine learning
+- Place-based health and wellbeing evidence
+- Spatial accessibility and service analysis
+- Regional performance and outcomes frameworks
+- Environmental intelligence and behavioural modelling
 
-- Visual storytelling through maps, figures and spatial narratives
+## Selected Projects
 
-🌱 Current focus:
+### ViSAGE (Visitation & Spatial Allocation for Greenspace Environments)
 
-I develop analytical foundations that support regional planning, housing evidence and place‑based decision-making across the West of England. This has included work on ViSAGE, a flexible modelling framework for simulating greenspace visitation and testing development impacts, alongside broader spatial evidence systems that integrate housing delivery, affordability, accessibility and environmental data.
+Development of a spatial modelling framework (v1.0-1.2) for understanding greenspace visitation patterns and testing the impacts of development, accessibility, site quality and environmental change on visitor behaviour.
 
-🧠 Theoretical interests:
+### West of England Homelessness & Rough Sleeping (HRS) Programme
 
-- Socio Spatial Perspective (SSP)
+Supporting regional monitoring, evidence development and predictive analytics to better understand homelessness pathways, service demand and outcomes across the West of England.
 
-- Actor‑Network Theory (ANT)
+### Health in All Policies (HIAP)
 
-- Applied Assemblage Theory (AAT)
+Development of place-based health outcomes frameworks that strengthen the integration of health considerations within regional policy, planning and decision-making.
 
-- Object‑Oriented Ontology (OOO)
+### Regional Spatial Development Strategy (SDS)
 
-These approaches shape how I think about environments, behaviour and the relational structures that underpin spatial systems.
+Contributing analytical evidence to support the West of England's long-term (30-year) approach to housing, infrastructure, employment and sustainable growth.
 
-🧰 Skills and interests:
+This includes work on:
 
-- Rigorous spatial modelling and simulation
+- Spatial accessibility and opportunity modelling
+- Housing and infrastructure evidence systems
+- Demographic and place-based data integration
+- Service accessibility analysis
+- Strategic spatial evidence development and scenario testing
 
-- Transparent, modular code design
+## Tools & Technologies
 
-- Scientific communication and figure sequencing
+**Python · R · SQL · GIS · Scikit-learn · Jupyter · Quarto · Git**
 
-- Environmental intelligence for everyday lives
+## Research & Analytical Interests
 
-- Place‑based analytics and socio-spatial insight
+- Spatial modelling and simulation
+- Public sector AI and advanced analytics
+- Housing and homelessness systems
+- Environmental intelligence
+- Reproducible analytical workflows
+- Data visualisation and analytical storytelling
 
-📫 Get in touch:
+My analytical approach draws on the **Socio-Spatial Perspective (SSP)**, **Actor-Network Theory (ANT)**, **Assemblage Theory**, and **Object-Oriented Ontology (OOO)**. These perspectives inform how I think about the relationships between people, places, infrastructures and non-human actors, and how those relationships shape social and spatial outcomes.
 
-I’m interested in discussing modelling approaches, spatial evidence development, greenspace accessibility or reproducible analytical workflows.
+Always interested in conversations around spatial analysis, machine learning, public policy, modelling and place-based evidence.
+
+
+
+
 <!--
+
+
 **TEOShea1888/TEOShea1888** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
