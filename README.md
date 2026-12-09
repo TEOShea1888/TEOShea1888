@@ -27,7 +27,7 @@ Development of a spatial modelling framework (**v1.0-1.2**) to understand greens
 
 Supporting regional monitoring, evidence development and predictive analytics to better understand homelessness pathways, service demand and outcomes across the West of England.
 
-### Health in All Policies (HIAP)
+### Health in All Policies (HIAP):
 
 Development of place-based health outcomes frameworks to strengthen the integration of health considerations into regional policy, planning, and decision-making.
 
