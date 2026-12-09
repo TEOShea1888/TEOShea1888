@@ -35,7 +35,7 @@ Development of place-based health outcomes frameworks to strengthen the integrat
 
 Contributing analytical evidence to support the West of England's long-term (30-year) approach to housing, infrastructure, employment and sustainable growth.
 
-This includes work on
+This includes work on:
 
 - Spatial accessibility and opportunity modelling
 - Housing and infrastructure evidence systems
@@ -56,7 +56,9 @@ This includes work on
 - Reproducible analytical workflows
 - Data visualisation and analytical storytelling
 
-My analytical approach draws on the **Socio-Spatial Perspective (SSP)**, **Actor-Network Theory (ANT)**, **Assemblage Theory**, and **Object-Oriented Ontology (OOO)**. 
+My analytical approach draws on: 
+
+**Socio-Spatial Perspective (SSP)**, **Actor-Network Theory (ANT)**, **Assemblage Theory**, and **Object-Oriented Ontology (OOO)**. 
 
 These perspectives inform how I think about the relationships between people, places, infrastructures and non-human actors, and how those relationships shape social and spatial outcomes.
 
